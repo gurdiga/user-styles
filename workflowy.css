@@ -107,14 +107,6 @@
 }
 
 @media only screen and (max-width: 600px) {
-  #app .topBar {
-    position: relative !important;
-  }
-
-  #app .page {
-    margin-top: -25px !important;
-  }
-
   /* Floating button */
   #app .tab-bar {
     width: 50px;
