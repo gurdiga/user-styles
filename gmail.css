@@ -111,3 +111,8 @@ h5,
 h6 {
   font-family: system-ui !important;
 }
+
+/* message list */
+.Tm.aeJ {
+  scrollbar-width: none;
+}
